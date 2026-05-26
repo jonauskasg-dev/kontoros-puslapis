@@ -73,4 +73,4 @@ Nuotraukos parinktos iš Unsplash ir išsaugotos lokaliai:
 - Hero: Margo Evardson, Klaipėdos architektūros kontrastas.
 - Klaipėda: Piotr AMS, Klaipėdos miesto vaizdas.
 - Biuras: Nastuh Abootalebi, modernus biuro interjeras.
-- Dokumentai: Scott Graham, dokumento pasirašymas.
+- Dokumentai: Helloquence, dokumento pasirašymas.
