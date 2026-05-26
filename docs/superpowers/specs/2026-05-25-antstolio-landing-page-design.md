@@ -71,7 +71,7 @@ Navigation links:
 
 - Paslaugos
 - Kaip kreiptis
-- Varžytinės
+- Varžytynės
 - DUK
 - Kontaktai
 
@@ -85,7 +85,7 @@ It will include the provided subtitle about vykdomieji dokumentai, faktinių apl
 
 - Susisiekti su kontora
 - Kaip mus rasti
-- Elektroninės varžytinės
+- Elektroninės varžytynės
 
 The hero may use a subtle Ken Burns-style image motion, disabled when `prefers-reduced-motion` is enabled.
 
@@ -97,7 +97,7 @@ A "Pasirinkite, kokiu klausimu kreipiatės" section will present five cards:
 - Gavau antstolio dokumentą
 - Reikia įteikti dokumentus
 - Reikia konstatuoti faktines aplinkybes
-- Domina varžytinės / realizuojamas turtas
+- Domina varžytynės / realizuojamas turtas
 
 Each card will include a simple icon, a short description, and a restrained hover state.
 
@@ -109,7 +109,7 @@ The services section will include six cards:
 - Faktinių aplinkybių konstatavimas
 - Dokumentų perdavimas ir įteikimas
 - Turto administravimas vykdymo procese
-- Turto realizavimas ir varžytinės
+- Turto realizavimas ir varžytynės
 - Kitos antstolio teikiamos paslaugos
 
 Text will remain short, official, and legally cautious.
@@ -135,7 +135,7 @@ CTA: "Atidaryti Antstolių informacinę sistemą"
 
 This section will explain that information about electronic auctions and realized property is published in the official electronic auction system.
 
-CTA: "Eiti į elektronines varžytines"
+CTA: "Eiti į elektronines varžytynes"
 
 Additional text will recommend contacting the office with auction or enforcement case details for specific property inspection or information.
 
@@ -146,7 +146,7 @@ The FAQ will be an accordion with short, careful answers:
 - Kokius dokumentus reikia pateikti kreipiantis į antstolį?
 - Kaip pateikti dokumentus elektroniniu būdu?
 - Gavau antstolio dokumentą. Ką turėčiau daryti?
-- Kur vyksta elektroninės varžytinės?
+- Kur vyksta elektroninės varžytynės?
 - Ar galima informaciją gauti telefonu?
 - Ar galima siųsti dokumentus el. paštu?
 
@@ -204,7 +204,7 @@ The site will not use non-essential cookies. Cookie policy text will state that 
 The home page will include:
 
 - Meta title: "Antstolis Giedrius Jonauskas Klaipėdoje | Antstolio kontora"
-- Meta description: "Antstolio Giedriaus Jonausko kontora Klaipėdoje: vykdomųjų dokumentų vykdymas, faktinių aplinkybių konstatavimas, dokumentų įteikimas, varžytinės ir kontaktai."
+- Meta description: "Antstolio Giedriaus Jonausko kontora Klaipėdoje: vykdomųjų dokumentų vykdymas, faktinių aplinkybių konstatavimas, dokumentų įteikimas, varžytynės ir kontaktai."
 - Exactly one H1.
 - Required H2 section structure.
 - JSON-LD markup as `LegalService` or `LocalBusiness`.
