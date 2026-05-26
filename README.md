@@ -11,7 +11,7 @@ slapuku-politika.html
 assets/
   css/style.css
   js/main.js
-  images/hero.webp
+  images/hero.jpg
   images/documents.webp
   images/office.webp
   images/klaipeda.webp
@@ -59,18 +59,18 @@ Prieš paleidimą būtina patvirtinti:
 
 Pakeiskite failus `assets/images/` aplanke, palikdami tuos pačius pavadinimus:
 
-- `hero.webp`
+- `hero.jpg`
 - `documents.webp`
 - `office.webp`
 - `klaipeda.webp`
 
-Rekomenduojamas formatas: `.webp`, 1600-2200 px pločio, optimizuotas internetui.
+Rekomenduojamas formatas: `.webp` arba optimizuotas `.jpg`, 1600-2200 px pločio, optimizuotas internetui.
 
 ## Naudotos nuotraukos
 
-Nuotraukos parinktos iš Unsplash ir išsaugotos lokaliai:
+Nuotraukos parinktos iš Unsplash ir Wikimedia Commons, išsaugotos lokaliai:
 
-- Hero: Arvydas Venckus, Klaipėdos senamiesčio krantinės vaizdas.
+- Hero: Pofka, Taravos Anikės skulptūra ir Klaipėdos dramos teatras, Wikimedia Commons, CC BY 4.0.
 - Klaipėda: Piotr AMS, Klaipėdos miesto vaizdas.
 - Biuras: Nastuh Abootalebi, modernus biuro interjeras.
 - Dokumentai: Helloquence, dokumento pasirašymas.

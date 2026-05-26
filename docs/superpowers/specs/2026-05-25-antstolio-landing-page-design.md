@@ -20,7 +20,7 @@ assets/
   js/
     main.js
   images/
-    hero.webp
+    hero.jpg
     documents.webp
     office.webp
     klaipeda.webp
@@ -57,7 +57,7 @@ Headings will use an elegant serif fallback stack. Body text will use a clear sa
 
 ## Imagery
 
-The site will use local `.webp` images in `assets/images/`. The preferred photo direction is Klaipėda architecture, office documents, modern office interiors, and paper/document textures. Photos must avoid recognizable faces, logos, aggressive debt-collection imagery, handcuffs, gavels, and legal clichés.
+The site will use local optimized images in `assets/images/`. The hero image will use a Taravos Anikė / Klaipėdos dramos teatras old town view. Supporting images may use `.webp`. Photos must avoid recognizable faces as the focal subject, logos, aggressive debt-collection imagery, handcuffs, gavels, and legal clichés.
 
 If downloaded source photos are used, they will be saved locally so the published page does not depend on remote image hosts.
 

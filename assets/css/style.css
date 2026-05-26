@@ -274,8 +274,8 @@ summary {
 }
 
 .hero-bg {
-  background-image: url("../images/hero.webp");
-  background-position: center;
+  background-image: url("../images/hero.jpg");
+  background-position: 12% center;
   background-size: cover;
   transform: scale(1.04);
   animation: heroDrift 22s ease-in-out infinite alternate;
@@ -1191,6 +1191,10 @@ p {
       radial-gradient(circle at 80% 10%, rgba(200, 164, 93, 0.14), transparent 35%),
       linear-gradient(180deg, rgba(11, 18, 32, 0.95) 0%, rgba(11, 18, 32, 0.78) 56%, rgba(11, 18, 32, 0.88) 100%),
       linear-gradient(90deg, rgba(11, 18, 32, 0.72), rgba(11, 18, 32, 0.24));
+  }
+
+  .hero-bg {
+    background-position: 35% center;
   }
 
   h1 {
