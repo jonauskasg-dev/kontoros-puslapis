@@ -36,16 +36,22 @@ External actions will use normal links only:
 
 ## Visual Direction
 
-Use the approved "Editorial Official" direction. The first impression should be dignified, stable, and readable: a dark blue or graphite hero over a local photographic background, warm white sections, restrained gold accents, and a subtle legal-process line motif in the process section. The design should feel official and modern without becoming aggressive, promotional, or intimidating.
+Use the approved "Klaipėda Legal — Warm Editorial" direction. The first impression should be dignified, stable, and readable: a dark navy hero over a local photographic background, warm cream page surfaces, paper-like cards, restrained gold accents, and a subtle legal-process line motif across the hero, service hover states, and process section. The design should feel official and modern without becoming aggressive, promotional, intimidating, or overly sales-oriented.
 
 The palette will use:
 
-- Dark blue / graphite: `#0F172A` or `#111827`.
-- Warm white: `#F8F6F1`.
+- Navy: `#0B1220`.
+- Graphite: `#111827`.
+- Cream: `#F7F2EA`.
+- Paper: `#FFFDF8`.
+- Text: `#1F2937`.
+- Muted text: `#6B7280`.
 - Gold accent: `#C8A45D`.
-- Gray-blue body text: `#64748B`.
-- White cards: `#FFFFFF`.
-- Light gray background: `#F3F4F6`.
+- Dark gold: `#A77C2F`.
+- Institutional blue: `#1E3A8A`.
+- Light blue: `#EFF6FF`.
+- Border: `#E6DED2`.
+- Error: `#B91C1C`.
 
 Headings will use an elegant serif fallback stack. Body text will use a clear sans-serif system stack to avoid external font tracking.
 
