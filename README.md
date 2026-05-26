@@ -70,7 +70,7 @@ Rekomenduojamas formatas: `.webp`, 1600-2200 px pločio, optimizuotas internetui
 
 Nuotraukos parinktos iš Unsplash ir išsaugotos lokaliai:
 
-- Hero: Margo Evardson, Klaipėdos architektūros kontrastas.
+- Hero: Arvydas Venckus, Klaipėdos senamiesčio krantinės vaizdas.
 - Klaipėda: Piotr AMS, Klaipėdos miesto vaizdas.
 - Biuras: Nastuh Abootalebi, modernus biuro interjeras.
 - Dokumentai: Helloquence, dokumento pasirašymas.
