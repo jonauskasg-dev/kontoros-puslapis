@@ -277,7 +277,7 @@ summary {
   position: relative;
   min-height: 76svh;
   display: grid;
-  grid-template-columns: minmax(0, 1.14fr) minmax(280px, 0.72fr);
+  grid-template-columns: minmax(0, 760px) minmax(180px, 1fr);
   align-items: center;
   gap: 52px;
   padding-block: 80px 70px;
@@ -426,75 +426,6 @@ p {
   border-color: var(--gold);
   color: var(--ink);
   transform: translateY(-2px);
-}
-
-.hero-panel {
-  justify-self: end;
-  width: min(100%, 430px);
-  min-height: 360px;
-  position: relative;
-}
-
-.document-stack {
-  position: absolute;
-  inset: 34px 28px 64px 24px;
-}
-
-.document-stack span {
-  position: absolute;
-  inset: 0;
-  border-radius: var(--radius);
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(248, 246, 241, 0.9)),
-    repeating-linear-gradient(0deg, transparent 0 18px, rgba(15, 23, 42, 0.08) 18px 19px);
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.28);
-  transform: rotate(-4deg);
-}
-
-.document-stack span:nth-child(2) {
-  inset: 18px -16px -12px 22px;
-  opacity: 0.82;
-  transform: rotate(3deg);
-}
-
-.document-stack span:nth-child(3) {
-  inset: 42px 22px -34px -8px;
-  opacity: 0.65;
-  transform: rotate(-1deg);
-}
-
-.process-mini {
-  position: absolute;
-  left: 34px;
-  right: 34px;
-  bottom: 28px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-}
-
-.process-mini span {
-  height: 3px;
-  border-radius: 999px;
-  background: rgba(200, 164, 93, 0.44);
-  overflow: hidden;
-}
-
-.process-mini span::before {
-  content: "";
-  display: block;
-  width: 45%;
-  height: 100%;
-  background: var(--gold);
-  animation: processPulse 2.8s ease-in-out infinite;
-}
-
-.process-mini span:nth-child(2)::before {
-  animation-delay: 220ms;
-}
-
-.process-mini span:nth-child(3)::before {
-  animation-delay: 440ms;
 }
 
 .section {
@@ -1028,18 +959,6 @@ p {
   }
 }
 
-@keyframes processPulse {
-  0%,
-  100% {
-    transform: translateX(-10%);
-    opacity: 0.72;
-  }
-  50% {
-    transform: translateX(130%);
-    opacity: 1;
-  }
-}
-
 @keyframes lineDraw {
   0%,
   100% {
@@ -1065,12 +984,6 @@ p {
   .feature-grid-reverse,
   .contacts-layout {
     grid-template-columns: 1fr;
-  }
-
-  .hero-panel {
-    justify-self: start;
-    min-height: 270px;
-    width: min(100%, 360px);
   }
 
   .sticky-head {
@@ -1305,14 +1218,6 @@ p {
 
   h2 {
     font-size: 28px;
-  }
-
-  .hero-panel {
-    min-height: 230px;
-  }
-
-  .document-stack {
-    inset: 24px 18px 52px 14px;
   }
 
   .choice-card,

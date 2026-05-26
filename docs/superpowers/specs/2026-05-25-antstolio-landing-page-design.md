@@ -36,7 +36,7 @@ External actions will use normal links only:
 
 ## Visual Direction
 
-Use the approved "Editorial Official" direction. The first impression should be dignified, stable, and readable: a dark blue or graphite hero over a local photographic background, warm white sections, restrained gold accents, and a subtle document-layer or legal-process line motif. The design should feel official and modern without becoming aggressive, promotional, or intimidating.
+Use the approved "Editorial Official" direction. The first impression should be dignified, stable, and readable: a dark blue or graphite hero over a local photographic background, warm white sections, restrained gold accents, and a subtle legal-process line motif in the process section. The design should feel official and modern without becoming aggressive, promotional, or intimidating.
 
 The palette will use:
 
