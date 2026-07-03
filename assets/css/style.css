@@ -1,28 +1,30 @@
 :root {
-  --color-navy: #0b1220;
-  --color-graphite: #111827;
-  --color-cream: #f7f2ea;
+  --color-navy: #172033;
+  --color-graphite: #273244;
+  --color-cream: #f7f3ea;
   --color-paper: #fffdf8;
   --color-text: #1f2937;
-  --color-muted: #6b7280;
-  --color-gold: #c8a45d;
-  --color-gold-dark: #a77c2f;
-  --color-blue: #1e3a8a;
-  --color-blue-light: #eff6ff;
-  --color-border: #e6ded2;
+  --color-muted: #667085;
+  --color-gold: #b9934a;
+  --color-gold-dark: #8a6828;
+  --color-blue: #274472;
+  --color-blue-light: #eef4fa;
+  --color-border: #e6e0d4;
+  --color-soft-blue: #f3f6fa;
+  --color-soft-gold: #f5ebd7;
   --color-error: #b91c1c;
   --ink: var(--color-navy);
   --ink-2: var(--color-graphite);
   --muted: var(--color-muted);
-  --paper: var(--color-cream);
+  --paper: var(--color-paper);
   --surface: var(--color-paper);
   --soft: #f2ebe1;
   --gold: var(--color-gold);
   --gold-dark: var(--color-gold-dark);
   --line: var(--color-border);
-  --shadow: 0 24px 64px rgba(31, 41, 55, 0.12);
-  --shadow-soft: 0 16px 36px rgba(31, 41, 55, 0.075);
-  --shadow-paper: 0 1px 0 rgba(255, 255, 255, 0.75) inset, 0 18px 42px rgba(31, 41, 55, 0.08);
+  --shadow: 0 24px 64px rgba(23, 32, 51, 0.12);
+  --shadow-soft: 0 16px 36px rgba(23, 32, 51, 0.07);
+  --shadow-paper: 0 1px 0 rgba(255, 255, 255, 0.75) inset, 0 18px 42px rgba(23, 32, 51, 0.08);
   --radius: 20px;
   --radius-large: 24px;
   --header-height: 76px;
@@ -283,9 +285,9 @@ summary {
 
 .hero-overlay {
   background:
-    radial-gradient(circle at 78% 12%, rgba(200, 164, 93, 0.16), transparent 34%),
-    linear-gradient(90deg, rgba(11, 18, 32, 0.98) 0%, rgba(11, 18, 32, 0.88) 45%, rgba(11, 18, 32, 0.52) 100%),
-    linear-gradient(180deg, rgba(11, 18, 32, 0.22), rgba(11, 18, 32, 0.8));
+    radial-gradient(circle at 78% 12%, rgba(185, 147, 74, 0.14), transparent 38%),
+    linear-gradient(90deg, rgba(23, 32, 51, 0.88) 0%, rgba(23, 32, 51, 0.72) 46%, rgba(39, 68, 114, 0.34) 100%),
+    linear-gradient(180deg, rgba(23, 32, 51, 0.12), rgba(23, 32, 51, 0.62));
 }
 
 .hero-inner {
@@ -367,16 +369,17 @@ p {
 .hero-contact {
   align-self: center;
   padding: 26px;
-  border: 1px solid rgba(200, 164, 93, 0.32);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--gold);
   border-radius: var(--radius);
-  background: rgba(11, 18, 32, 0.62);
+  background: rgba(255, 253, 248, 0.96);
   backdrop-filter: blur(8px);
-  box-shadow: var(--shadow-soft);
+  box-shadow: var(--shadow);
 }
 
 .hero-contact-title {
   margin: 0 0 18px;
-  color: var(--gold);
+  color: var(--gold-dark);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.04em;
@@ -395,17 +398,17 @@ p {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  color: rgba(255, 253, 248, 0.9);
+  color: var(--color-text);
   font-size: 15px;
   line-height: 1.4;
 }
 
 .hero-contact-list a {
-  color: rgba(255, 253, 248, 0.9);
+  color: var(--color-text);
 }
 
 .hero-contact-list a:hover {
-  color: var(--gold);
+  color: var(--gold-dark);
 }
 
 .hero-contact-icon {
@@ -450,15 +453,15 @@ p {
 .hero-contact-note {
   display: block;
   margin-top: 4px;
-  color: rgba(255, 253, 248, 0.62);
+  color: var(--color-muted);
   font-size: 12px;
   line-height: 1.4;
 }
 
 /* AIS section emphasized above contacts */
 .ais-section {
-  background: var(--color-navy);
-  color: var(--color-paper);
+  background: var(--color-blue-light);
+  color: var(--color-text);
   position: relative;
 }
 
@@ -466,35 +469,41 @@ p {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 20% 20%, rgba(200, 164, 93, 0.14), transparent 55%);
+  background: radial-gradient(circle at 82% 12%, rgba(185, 147, 74, 0.08), transparent 45%);
   pointer-events: none;
 }
 
 .ais-section .feature-panel {
   position: relative;
   z-index: 1;
+  padding: 34px;
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-large);
+  background: var(--color-paper);
+  box-shadow: var(--shadow);
 }
 
 .ais-section h2 {
-  color: var(--color-paper);
+  color: var(--color-navy);
 }
 
 .ais-section .official-label {
-  background: rgba(200, 164, 93, 0.14);
-  border-color: rgba(200, 164, 93, 0.4);
-  color: var(--gold);
+  background: var(--color-soft-gold);
+  border-color: rgba(185, 147, 74, 0.4);
+  color: var(--gold-dark);
 }
 
 .ais-lead {
   font-size: 18px;
   line-height: 1.6;
-  color: rgba(255, 253, 248, 0.86);
+  color: var(--color-text);
 }
 
 .ais-hint {
   margin-top: 16px;
   font-size: 14px;
-  color: rgba(255, 253, 248, 0.6);
+  color: var(--color-muted);
 }
 
 .button-large {
@@ -503,7 +512,7 @@ p {
 }
 
 .ais-section .feature-visual img {
-  border-color: rgba(200, 164, 93, 0.35);
+  border-color: var(--color-border);
 }
 
 /* Contacts notice block */
@@ -544,7 +553,7 @@ p {
 
 .contact-card-note {
   font-size: 13px !important;
-  color: rgba(255, 255, 255, 0.55) !important;
+  color: var(--color-muted) !important;
   margin-top: -6px;
 }
 
@@ -693,7 +702,7 @@ p {
   grid-column: span 2;
   min-height: 170px;
   background:
-    linear-gradient(135deg, rgba(11, 18, 32, 0.94), rgba(17, 24, 39, 0.86)),
+    linear-gradient(135deg, rgba(23, 32, 51, 0.86), rgba(39, 68, 114, 0.72)),
     url("../images/klaipeda.webp") center / cover;
   color: var(--surface);
 }
@@ -1041,9 +1050,9 @@ p {
 
 .contacts-section {
   background:
-    radial-gradient(circle at 82% 18%, rgba(200, 164, 93, 0.12), transparent 30%),
-    var(--color-navy);
-  color: var(--surface);
+    radial-gradient(circle at 82% 18%, rgba(185, 147, 74, 0.06), transparent 34%),
+    var(--color-soft-blue);
+  color: var(--color-text);
 }
 
 .contacts-layout {
@@ -1055,22 +1064,23 @@ p {
 
 .contacts-copy p:not(.eyebrow) {
   margin-top: 18px;
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--color-muted);
 }
 
 .contact-card {
   display: grid;
   gap: 12px;
   padding: 32px;
-  border: 1px solid rgba(200, 164, 93, 0.22);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--gold);
   border-radius: var(--radius-large);
-  background: rgba(255, 253, 248, 0.075);
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+  background: var(--color-paper);
+  box-shadow: var(--shadow);
   font-style: normal;
 }
 
 .contact-card strong {
-  color: var(--surface);
+  color: var(--color-navy);
   font-family: var(--serif);
   font-size: 28px;
   line-height: 1.15;
@@ -1078,11 +1088,11 @@ p {
 
 .contact-card span,
 .contact-card a {
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--color-text);
 }
 
 .contact-card a:hover {
-  color: var(--gold);
+  color: var(--gold-dark);
 }
 
 .site-footer {
@@ -1135,8 +1145,8 @@ p {
   grid-template-columns: repeat(3, 1fr);
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 14px;
-  background: rgba(11, 18, 32, 0.96);
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.28);
+  background: rgba(23, 32, 51, 0.97);
+  box-shadow: 0 18px 40px rgba(23, 32, 51, 0.24);
   overflow: hidden;
 }
 
@@ -1372,9 +1382,9 @@ p {
 
   .hero-overlay {
     background:
-      radial-gradient(circle at 80% 10%, rgba(200, 164, 93, 0.14), transparent 35%),
-      linear-gradient(180deg, rgba(11, 18, 32, 0.95) 0%, rgba(11, 18, 32, 0.78) 56%, rgba(11, 18, 32, 0.88) 100%),
-      linear-gradient(90deg, rgba(11, 18, 32, 0.72), rgba(11, 18, 32, 0.24));
+      radial-gradient(circle at 80% 10%, rgba(185, 147, 74, 0.12), transparent 38%),
+      linear-gradient(180deg, rgba(23, 32, 51, 0.86) 0%, rgba(23, 32, 51, 0.66) 56%, rgba(23, 32, 51, 0.8) 100%),
+      linear-gradient(90deg, rgba(23, 32, 51, 0.6), rgba(39, 68, 114, 0.2));
   }
 
   .hero-bg {
